@@ -1,11 +1,11 @@
 {
   "name": "scalr-action",
-  "version": "1.7.1",
+  "version": "1.9.0",
   "description": "",
   "main": "index.js",
   "packageManager": "npm@11.12.1",
   "scripts": {
-    "build": "./node_modules/.bin/ncc build src/terraform.js -o dist/terraform -m && ./node_modules/.bin/ncc build src/wrapper.js -o dist/wrapper -m && ./node_modules/.bin/ncc build src/cleanup.js -o dist/cleanup -m",
+    "build": "ncc build src/terraform.js -o dist/terraform -m && ncc build src/wrapper.js -o dist/wrapper -m && ncc build src/cleanup.js -o dist/cleanup -m",
     "test": "node --test"
   },
   "repository": {
